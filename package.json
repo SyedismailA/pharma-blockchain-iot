@@ -1,0 +1,29 @@
+{
+  "name": "pharma-blockchain-iot",
+  "version": "1.0.0",
+  "description": "Cyber-Resilient Blockchain-IoT Framework for Pharmaceutical Cold Chain Logistics",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "keywords": [
+    "blockchain",
+    "iot",
+    "pharmaceutical",
+    "cold-chain",
+    "smart-contracts",
+    "anomaly-detection"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "crypto-js": "^4.2.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
